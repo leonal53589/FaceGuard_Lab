@@ -1,0 +1,20 @@
+:root {
+  --ink: #1d2529;
+  --body: #536067;
+  --muted: #7b878d;
+  --line: #d9e0e3;
+  --line-strong: #b9c5ca;
+  --canvas: #eef3f4;
+  --surface: #fbfcfb;
+  --surface-2: #f4f8f7;
+  --graphite: #263238;
+  --graphite-2: #34454b;
+  --primary: #f15b2a;
+  --primary-dark: #c8451c;
+  --cyan: #1aa6a6;
+  --cyan-soft: #d9f3ef;
+  --success: #1f8a65;
+  --error: #c73f52;
+  --font-sans: Inter, "Helvetica Neue", Arial, "Microsoft YaHei", sans-serif;
+  --font-mono: "JetBrains Mono", "Fira Code", Consolas, monospace;
+}

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Model Lab | FaceGuard 核心算法</title>
+  <link rel="stylesheet" href="/shared/tokens.css" />
+  <link rel="stylesheet" href="/vendor/katex.min.css" />
+  <link rel="stylesheet" href="/model-lab.css" />
+</head>
+<body>
+  <div class="labShell">
+    <header class="labHero">
+      <div class="labBrand">
+        <div class="mark">FG</div>
+        <div>
+          <h1>Model Lab</h1>
+          <p>核心算法与推理解析 · 代码实现 + 数理说明</p>
+        </div>
+      </div>
+      <nav class="labNav" aria-label="站点导航">
+        <a href="/index.html">实验台</a>
+        <a class="active" href="/model-lab.html">算法原理</a>
+      </nav>
+    </header>
+
+    <div class="labLayout">
+      <aside class="labSidebar">
+        <h2>模块目录</h2>
+        <div id="moduleNav" class="moduleNav"></div>
+        <div class="statusMini" id="statusMini">读取模型状态…</div>
+      </aside>
+
+      <main class="labMain">
+        <article class="panel prosePanel">
+          <div class="sectionHead">
+            <div>
+              <h3 id="moduleTitle">加载中</h3>
+              <p id="moduleSummary"></p>
+            </div>
+            <a id="benchLink" class="benchLink" href="/index.html">在实验台验证</a>
+          </div>
+          <div id="markdownBody" class="markdownBody"></div>
+        </article>
+<section class="panel codePanel">
+          <div class="sectionHead">
+            <div>
+              <h3>代码实现与算法分析</h3>
+              <p id="codeMeta">C++ model 代码的实现以及对应的原理说明</p>
+            </div>
+            <button id="expandSnippet" type="button">展开完整函数</button>
+          </div>
+          <pre><code id="snippetCode" class="language-cpp"></code></pre>
+          <div class="annotationWrap">
+            <h4>算法原理注解</h4>
+            <div id="annotationBody" class="annotationBody"></div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script src="/vendor/marked.min.js"></script>
+  <script src="/vendor/katex.min.js"></script>
+  <script src="/vendor/auto-render.min.js"></script>
+  <script src="/vendor/mermaid.min.js"></script>
+  <script src="/vendor/highlight.min.js"></script>
+  <script src="/vendor/cpp.min.js"></script>
+  <script src="/model-lab.js"></script>
+</body>
+</html>
